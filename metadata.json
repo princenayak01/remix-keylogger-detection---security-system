@@ -1,0 +1,8 @@
+{
+  "name": "Remix Keylogger Detection \u0026 Security System",
+  "description": "Comprehensive cybersecurity analysis, malware threat detection, accessibility service auditing, and keylogger defense system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
